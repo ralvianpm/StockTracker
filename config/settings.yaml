@@ -1,0 +1,32 @@
+alerts:
+  price_change:
+    enabled: false
+    threshold: 2.0
+export:
+  directory: data
+  formats:
+  - csv
+  - json
+logging:
+  file: logs/tracker.log
+  level: INFO
+tracking:
+  market_close: '15:30'
+  market_open: 09:00
+  update_interval: 5
+  watchlist:
+  - alert_threshold: 2.0
+    name: Bank BCA
+    symbol: BBCA.JK
+  - alert_threshold: 2.0
+    name: Bank BRI
+    symbol: BBRI.JK
+  - alert_threshold: 2.5
+    name: Telkom
+    symbol: TLKM.JK
+  - alert_threshold: 3.0
+    name: United Tractors
+    symbol: UNTR.JK
+  - alert_threshold: 2.5
+    name: Astra International
+    symbol: ASII.JK

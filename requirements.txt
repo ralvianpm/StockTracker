@@ -1,0 +1,1 @@
+requests>=2.31.0\nloguru>=0.7.2\npyyaml>=6.0.1\nschedule>=1.2.1\nopenpyxl>=3.1.2\npandas>=2.2.0\n
